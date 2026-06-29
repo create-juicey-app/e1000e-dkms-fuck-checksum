@@ -1,6 +1,10 @@
 # the amazing checksum fucker
-## This is a DKMS patch, it might not work with new versions of linux
-### PLEASE DO AN ISSUE IF IT GOES WRONG SO I CAN UPDATE IT
+
+> [!WARNING]  
+> This only works on cachyos don't use this 
+
+This is a DKMS patch, it might not work with new versions of linux
+PLEASE DO AN ISSUE IF IT GOES WRONG SO I CAN UPDATE IT
 
 -- instructions --
 
